@@ -11,7 +11,7 @@
     "bump": "node scripts/bump.mjs"
   },
   "overrides": {
-    "serialize-javascript": "7.0.5"
+    "serialize-javascript": "7.1.6"
   },
   "version": "0.1.2"
 }
